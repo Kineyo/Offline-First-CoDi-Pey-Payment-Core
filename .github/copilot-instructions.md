@@ -1,0 +1,1 @@
+../cloud-gateway/AGENTS.md
